@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menu */
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+nav a:hover {
+    background-color: #555;
+}
+
+/* Conteúdo */
+section {
+    padding: 20px;
+}
+
+/* Formulário */
+form {
+    max-width: 300px;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+button {
+    padding: 8px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+button:hover {
+    background-color: #555;
+}
